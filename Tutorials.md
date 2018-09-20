@@ -6,7 +6,7 @@ by running
 
 `jupyter notebook`
 
-and open the notebooks:
+from the command line, which opens a new browser window, and open the notebooks:
 
 `QCL_guide.ipynb`
 `Opt_guide.ipynb`
