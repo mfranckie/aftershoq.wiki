@@ -1,6 +1,6 @@
 Welcome to the aftershoq wiki!
 
-Installation
+[Installation](https://github.com/mfranckie/aftershoq/wiki/Installation)
 
 Tutorials
 
