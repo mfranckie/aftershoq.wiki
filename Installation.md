@@ -1,3 +1,5 @@
+# Linux/MacOS
+
 1. Clone or download the source code. 
 
     `git clone --recursive http://github.com/mfranckie/aftershoq.git`
@@ -16,3 +18,7 @@ or
 4. Make sure your python installation includes numpy, scipy, and matplotlib.
 
 5. If you run a separate simulation program, it may be convenient to also include it in your system path.
+
+# Windows
+
+To be updated
