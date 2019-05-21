@@ -64,38 +64,6 @@ for d in s.dopings:
     [2.5, 4.3, 1e+18]
 
 
-There are also many pre-defined structures (and more to be added) in the module
-```
-aftershoq.qcls
-```
-
-
-
-
-
-
-```python
-from aftershoq.qcls import EV2416
-
-s2 = EV2416()
-print(s2)
-print("Doping regions:")
-for d in s2.dopings:
-    print(d)
-```
-
-    [width, Material, eta, lambda] (id=1)
-    [3.1, Al_0.25GaAs, 0.1, 10]
-    [8.5, GaAs, 0.1, 10]
-    [1.8, Al_0.25GaAs, 0.1, 10]
-    [8.7, GaAs, 0.1, 10]
-    [3.0, GaAs, 0.1, 10]
-    [6.0, GaAs, 0.1, 10]
-    
-    Doping regions:
-    [22.1, 25.1, 1.5e+17]
-
-
 # Strain
 
 The strain of the individual layers will provide the entire structure with an overall strain. The total strain ```h``` has to be kept below a certain critical value ```Sc``` in order to prevent relaxation.
