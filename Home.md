@@ -6,5 +6,12 @@ Welcome to the aftershoq wiki!
 
 [Installation](https://github.com/mfranckie/aftershoq/wiki/Installation)
 
-[Tutorials](https://github.com/mfranckie/aftershoq/wiki/Tutorials)
+[Materials](https://github.com/mfranckie/aftershoq/wiki/Materials)
 
+[Structures](https://github.com/mfranckie/aftershoq/wiki/Structure)
+
+[QCLs](https://github.com/mfranckie/aftershoq/wiki/QCLs)
+
+[Optimization](https://github.com/mfranckie/aftershoq/wiki/Optimization)
+
+[Tutorials](https://github.com/mfranckie/aftershoq/wiki/Tutorials)
