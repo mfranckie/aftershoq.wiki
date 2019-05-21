@@ -1,6 +1,3 @@
-
-# Materials
-
 A database of pre-defined materials commonly used for QCLs (III-V, II-VI, as well as group IV) are provieded in 
 
 ```
@@ -167,8 +164,3 @@ and the (static)
 loaded_mat = Material.load()
 ```
 methods.
-
-
-```python
-
-```
