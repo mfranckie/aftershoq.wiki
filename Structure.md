@@ -153,8 +153,3 @@ and (the static)
 Structure.load(filename)
 ```
 methods.
-
-
-```python
-
-```
